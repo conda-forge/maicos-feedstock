@@ -1,5 +1,5 @@
 {% set name = "maicos" %}
-{% set version = "0.13.1" %}
+{% set version = "0.13.2" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/maicos-{{ version }}.tar.gz
-  sha256: e7c456f6fc0d09a3728617397495a7ca37858732220bb7e1a30788ae389cb7ca
+  sha256: 4e7ed484c741bd5d4ff6a27165585ed33928e11331274018aaaa87400fbbd531
 
 build:
   noarch: python
